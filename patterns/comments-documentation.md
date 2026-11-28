@@ -47,7 +47,7 @@ Rules that must hold need **enforcement in code** — docs are the index. Commen
 
 ## API docs
 
-OpenAPI entries for Netlify/Worker routes — five lines beats a novel in handler header.
+OpenAPI entries for API handler routes — five lines beats a novel in handler header.
 
 ## References
 
